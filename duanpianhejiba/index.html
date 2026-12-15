@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短篇合集_精选短篇小说在线阅读_短篇故事合集推荐</title>
+<meta name="description" content="短篇合集是专注中文短篇小说与故事精选的阅读品牌，按月推出主题短篇合集，收录都市、情感、悬疑与治愈故事，支持在线阅读、收藏与共读讨论。">
+<meta name="keywords" content="短篇合集,短篇小说,短篇故事,小说合集,在线阅读">
+<meta name="author" content="短篇合集">
+<meta name="theme-color" content="#2f4858">
+<link rel="canonical" href="https://www.duanpianjihe.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="短篇合集_精选短篇小说在线阅读_短篇故事合集推荐">
+<meta property="og:description" content="短篇合集以主题编辑的方式收录中文短篇小说与故事，一月一辑，短小读完，余味很长。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --ink:#1c2a33;
+  --ink-2:#41535f;
+  --brand:#2f4858;
+  --brand-2:#3d6b7d;
+  --accent:#c9633f;
+  --accent-soft:#f2ddd2;
+  --teal:#5c8d89;
+  --paper:#f5f1ea;
+  --paper-2:#efe8dd;
+  --line:#dbd2c4;
+  --white:#fffdfa;
+  --shadow:0 10px 30px rgba(28,42,51,.10);
+  --radius:14px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.5vw,1.2rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,241,234,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:700;font-size:1.25rem;letter-spacing:.12em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--paper-2);color:var(--brand);outline:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem;margin-left:.6rem}
+.icon-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:1rem;
+  display:grid;place-items:center;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-1px)}
+.menu-toggle{display:none}
+@media(max-width:860px){
+  .menu-toggle{display:grid}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 4%;
+    box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.7rem .9rem;border-radius:8px}
+  .nav-tools{margin-left:auto}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 400px at 12% -10%,rgba(92,141,137,.20),transparent 60%),
+    radial-gradient(900px 380px at 92% 0%,rgba(201,99,63,.16),transparent 60%),
+    linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.28em;color:var(--accent);
+  border:1px solid var(--accent);border-radius:999px;padding:.25rem .9rem;margin-bottom:1.1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--accent);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand)}
+.btn-ghost:hover{background:var(--brand);color:#fff}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:-1rem;left:-1rem;background:var(--white);border:1px solid var(--line);
+  border-radius:12px;padding:.6rem 1rem;font-size:.85rem;color:var(--ink-2);box-shadow:var(--shadow);
+}
+.hero-badge strong{color:var(--accent);font-size:1.1rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;list-style:none;padding:0}
+.hero-stats li strong{display:block;font-size:1.3rem;color:var(--brand)}
+.hero-stats li span{font-size:.85rem;color:var(--ink-2)}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-badge{left:auto;right:.6rem;bottom:-.8rem}
+}
+
+/* section base */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.section-head .eyebrow{
+  font-size:.78rem;letter-spacing:.26em;color:var(--teal);font-weight:700;margin-bottom:.5rem;
+  display:block;text-transform:uppercase;
+}
+.section-head p{margin:0;color:var(--ink-2)}
+.alt{background:var(--white);border-block:1px solid var(--line)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.about-list li{padding-left:1.6rem;position:relative;color:var(--ink-2)}
+.about-list li::before{
+  content:"";position:absolute;left:0;top:.65em;width:.6rem;height:.6rem;
+  background:var(--accent);border-radius:2px;transform:rotate(45deg);
+}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--teal);color:var(--teal)}
+.chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:var(--white);border-radius:999px;padding:.28rem .5rem .28rem .9rem}
+.search-box input{
+  border:0;background:transparent;outline:none;font-family:inherit;font-size:.92rem;
+  width:12rem;color:var(--ink);padding:.25rem 0;
+}
+.search-box input:focus-visible{outline:none}
+.search-box:focus-within{border-color:var(--teal);box-shadow:0 0 0 3px rgba(92,141,137,.16)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.82rem;cursor:pointer;font-family:inherit;
+}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:clamp(1rem,2.2vw,1.6rem)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--teal)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card .tag{font-size:.74rem;letter-spacing:.12em;color:var(--accent);font-weight:700}
+.card h3{margin:0}
+.card h3 a{color:var(--ink)}
+.card h3 a:hover{color:var(--accent)}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card .meta{display:flex;align-items:center;gap:.8rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-2)}
+.card .meta .like{
+  margin-left:auto;border:1px solid var(--line);background:transparent;color:var(--ink-2);
+  border-radius:999px;padding:.22rem .7rem;cursor:pointer;font-family:inherit;font-size:.82rem;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.card .meta .like:hover{border-color:var(--accent);color:var(--accent)}
+.card .meta .like[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.empty-hint{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:var(--paper-2);border-radius:var(--radius)}
+.empty-hint.show{display:block}
+
+/* editor picks */
+.picks-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem)}
+.pick-main{background:var(--brand);color:#f3ece2;border-radius:var(--radius);overflow:hidden;position:relative}
+.pick-main img{aspect-ratio:16/9;object-fit:cover;opacity:.92}
+.pick-main .inner{padding:1.4rem 1.6rem 1.7rem}
+.pick-main h3{color:#fff;font-size:clamp(1.2rem,2vw,1.55rem)}
+.pick-main p{color:#d8cfc4;margin-bottom:.9rem}
+.pick-main a{color:#f0c9b3;font-weight:700}
+.pick-main a:hover{color:#fff}
+.pick-list{display:grid;gap:.9rem;list-style:none;margin:0;padding:0}
+.pick-list li{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:.2s;
+}
+.pick-list li:hover{border-color:var(--teal);box-shadow:var(--shadow)}
+.pick-list .rank{
+  font-family:Georgia,serif;font-size:1.4rem;color:var(--teal);font-weight:700;line-height:1;min-width:1.6rem;
+}
+.pick-list h4{margin:0 0 .2rem;font-size:1rem}
+.pick-list span{font-size:.84rem;color:var(--ink-2)}
+@media(max-width:860px){.picks-grid{grid-template-columns:1fr}}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.55em;width:14px;height:14px;border-radius:50%;
+  background:var(--paper);border:3px solid var(--teal);
+}
+.timeline time{font-size:.82rem;letter-spacing:.1em;color:var(--accent);font-weight:700;display:block}
+.timeline h3{margin:.25rem 0 .3rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* quote */
+.quote-band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  color:#f4ede4;text-align:center;
+}
+.quote-band blockquote{margin:0 auto;max-width:44rem;font-size:clamp(1.1rem,2.2vw,1.5rem);line-height:1.8}
+.quote-band cite{display:block;margin-top:1rem;font-size:.9rem;color:#c9bfb3;font-style:normal;letter-spacing:.16em}
+
+/* faq */
+.faq{max-width:52rem;margin-inline:auto}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item:first-child{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.1rem .2rem;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;gap:1rem;align-items:center;justify-content:space-between;transition:.2s;
+}
+.faq-q:hover{color:var(--accent)}
+.faq-q .mark{color:var(--teal);transition:transform .25s;font-size:1.2rem}
+.faq-q[aria-expanded="true"] .mark{transform:rotate(45deg);color:var(--accent)}
+.faq-a{overflow:hidden;max-height:0;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 .2rem 1.2rem;color:var(--ink-2);font-size:.95rem}
+.faq-a.open{max-height:24rem}
+
+/* footer */
+footer.site{background:var(--ink);color:#cfc7bc;padding:clamp(2.2rem,4vw,3.4rem) 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(1.2rem,3vw,2.4rem)}
+footer.site h4{color:#fff;font-size:.95rem;letter-spacing:.14em;margin:0 0 .9rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer.site a{color:#b9b1a6}
+footer.site a:hover{color:#f0c9b3}
+.foot-about p{font-size:.9rem;margin:0 0 .8rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#a49b90;
+}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  font-family:inherit;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+:focus-visible{outline:3px solid rgba(201,99,63,.55);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="短篇合集首页"><span class="dot" aria-hidden="true"></span>短篇合集</a>
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="nav-link">关于合集</a></li>
+        <li><a href="#works" class="nav-link">短篇精选</a></li>
+        <li><a href="#picks" class="nav-link">编辑推荐</a></li>
+        <li><a href="#journal" class="nav-link">合集日志</a></li>
+        <li><a href="#faq" class="nav-link">共读问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn" id="shareBtn" aria-label="复制本站链接" title="复制链接">⤴</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">MONTHLY STORIES</span>
+        <h1 id="heroTitle">短篇合集，把一个月里最好的短篇小说收进一册</h1>
+        <p class="lead">短篇合集是一个以主题编辑为核心的短篇小说阅读品牌。我们每月围绕一个母题，挑选十二篇完成度高的短篇故事，固定每周更新，让读完一篇的时间变成一段可以安放情绪的留白。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">开始阅读短篇</a>
+          <a class="btn btn-ghost" href="#about">了解合集方式</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>128</strong><span>已收录短篇</span></li>
+          <li><strong>36</strong><span>主题合集</span></li>
+          <li><strong>4.9</strong><span>读者平均评分</span></li>
+        </ul>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="书桌上摊开的短篇小说集与一杯热茶" loading="eager" width="900" height="675">
+        <div class="hero-badge"><strong>十二月</strong> · 新辑《冬夜短篇合集》上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About the Collection</span>
+        <h2 id="aboutTitle">短篇合集是怎样的一个地方</h2>
+        <p>我们相信短篇不是长篇的压缩，而是一种独立的阅读节奏。一篇好的短篇小说，只需要二十分钟，却能在心里停留很久。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>一月一辑，主题先行</h3>
+          <p>每一辑短篇合集都从同一个主题出发：冬夜、旧信、便利店、搬家日、暴雨将至。编辑先定主题，再从投稿与邀约作品中筛选，最后以阅读顺序重新编排，让十二篇短篇故事在合集中彼此呼应，读起来像一次完整的散步。</p>
+          <h3>篇幅克制，完成度优先</h3>
+          <p>我们偏爱三千到一万字之间的短篇小说：有清晰的人物、有一个能被记住的瞬间、有一个不需要解释的结尾。短篇合集的选稿标准不是名气，而是作品是否能独立成立，是否值得被反复翻开。</p>
+          <ul class="about-list">
+            <li>编辑初审 + 两位外部评审交叉读稿，减少偏好误差</li>
+            <li>每篇短篇附作者手记，说明故事从哪里长出来</li>
+            <li>合集提供纸质与线上两种阅读方式，线上版永久可读</li>
+            <li>读者留言会被整理进下一辑的编辑手记</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=70" alt="短篇合集编辑在稿纸上修改短篇小说文字" loading="lazy" width="900" height="619">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Stories</span>
+        <h2 id="worksTitle">本季短篇精选</h2>
+        <p>按题材筛选，或直接搜索关键词，快速找到你想读的那一篇短篇故事。点击标签可组合过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="短篇题材筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="都市" aria-pressed="false">都市</button>
+        <button class="chip" data-cat="情感" aria-pressed="false">情感</button>
+        <button class="chip" data-cat="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-cat="治愈" aria-pressed="false">治愈</button>
+        <div class="search-box">
+          <label for="storySearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索短篇</label>
+          <input id="storySearch" type="search" placeholder="搜索短篇标题或题材…" autocomplete="off">
+          <button type="button" id="searchClear">清空</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="storyGrid">
+        <article class="card" data-cat="都市" data-title="冬夜末班车">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="雪夜里驶过的末班公交车车窗灯光" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">都市 · 短篇合集</span>
+            <h3><a href="#works">冬夜末班车</a></h3>
+            <p>一个每天赶末班车的人，在车厢里认出了十年前的同桌。两人谁也没有先开口。</p>
+            <div class="meta">
+              <span>林泊 · 6200字</span>
+              <button class="like" aria-pressed="false" data-base="86">♥ <span>86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="情感" data-title="旧信不寄">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="信封与钢笔摆放在木质书桌上" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">情感 · 短篇合集</span>
+            <h3><a href="#works">旧信不寄</a></h3>
+            <p>整理母亲遗物时，她发现一沓从未寄出的信，收信人写着一个陌生男人的名字。</p>
+            <div class="meta">
+              <span>周和 · 8800字</span>
+              <button class="like" aria-pressed="false" data-base="124">♥ <span>124</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第七把钥匙">
+          <img src="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=700&q=70" alt="一排挂在墙上的旧钥匙与锁孔" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">悬疑 · 短篇合集</span>
+            <h3><a href="#works">第七把钥匙</a></h3>
+            <p>旅馆老板给了她七把钥匙，说只有一把能打开真正的房间。走廊尽头还在亮着灯。</p>
+            <div class="meta">
+              <span>顾隐 · 7400字</span>
+              <button class="like" aria-pressed="false" data-base="203">♥ <span>203</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-title="便利店的凌晨四点">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="深夜便利店明亮的货架与玻璃门" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">治愈 · 短篇合集</span>
+            <h3><a href="#works">便利店的凌晨四点</a></h3>
+            <p>值夜班的店员记得每个熟客买什么，也记得他们从哪一天开始不再出现。</p>
+            <div class="meta">
+              <span>陆晴 · 5600字</span>
+              <button class="like" aria-pressed="false" data-base="311">♥ <span>311</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-title="搬家日的雨">
+          <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=700&q=70" alt="雨天窗边的空房间与纸箱" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">都市 · 短篇合集</span>
+            <h3><a href="#works">搬家日的雨</a></h3>
+            <p>搬家那天下起雨，她坐在空房间里，最后一次听楼上的脚步声经过天花板。</p>
+            <div class="meta">
+              <span>沈屿 · 6900字</span>
+              <button class="like" aria-pressed="false" data-base="77">♥ <span>77</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="情感" data-title="两个人的菜单">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=70" alt="餐馆桌面上的手写菜单与两副餐具" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">情感 · 短篇合集</span>
+            <h3><a href="#works">两个人的菜单</a></h3>
+            <p>分手后他们仍常去同一家小馆，各自点单，从不相邻，直到菜单换了新菜。</p>
+            <div class="meta">
+              <span>何澈 · 5200字</span>
+              <button class="like" aria-pressed="false" data-base="158">♥ <span>158</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="录音带里的第三个人">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=700&q=70" alt="复古磁带录音机与拆开的录音带" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">悬疑 · 短篇合集</span>
+            <h3><a href="#works">录音带里的第三个人</a></h3>
+            <p>修复旧录音时，他听见母亲和父亲之外，还有一个声音在低声数着日子。</p>
+            <div class="meta">
+              <span>江砚 · 9100字</span>
+              <button class="like" aria-pressed="false" data-base="142">♥ <span>142</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-title="给阳台留一盏灯">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=700&q=70" alt="夜晚亮着灯的居民楼阳台与绿植" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">治愈 · 短篇合集</span>
+            <h3><a href="#works">给阳台留一盏灯</a></h3>
+            <p>独居老人每晚为对面楼里加班的年轻人留灯，两人从未说过一句话。</p>
+            <div class="meta">
+              <span>温野 · 4800字</span>
+              <button class="like" aria-pressed="false" data-base="268">♥ <span>268</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的短篇，试试其他题材或清空搜索词。</p>
+    </div>
+  </section>
+
+  <!-- PICKS -->
+  <section id="picks" class="alt" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Editor's Picks</span>
+        <h2 id="picksTitle">编辑推荐：值得重读的短篇合集</h2>
+        <p>这些短篇故事来自不同专辑，却共享同一种克制的气质。适合在通勤、睡前或一个没有安排的下午读完。</p>
+      </div>
+      <div class="picks-grid">
+        <article class="pick-main">
+          <img src="https://images.unsplash.com/photo-1524578271613-d550eacf6090?auto=format&fit=crop&w=900&q=70" alt="窗边阅读短篇合集的人与翻开的书页" loading="lazy" width="900" height="506">
+          <div class="inner">
+            <h3>本月主推 ·《冬夜短篇合集》</h3>
+            <p>十二个发生在冬天的短篇故事，从初雪写到跨年。收录《冬夜末班车》《给阳台留一盏灯》等作品，附编辑对谈一篇，聊短篇里那些没有说完的话。</p>
+            <a href="#works">进入合集在线阅读 →</a>
+          </div>
+        </article>
+        <ul class="pick-list">
+          <li>
+            <span class="rank">01</span>
+            <div><h4>旧信不寄</h4><span>情感 · 一次对母亲青春的回访</span></div>
+          </li>
+          <li>
+            <span class="rank">02</span>
+            <div><h4>第七把钥匙</h4><span>悬疑 · 结构精巧，结尾留白</span></div>
+          </li>
+          <li>
+            <span class="rank">03</span>
+            <div><h4>便利店的凌晨四点</h4><span>治愈 · 城市夜归人的群像</span></div>
+          </li>
+          <li>
+            <span class="rank">04</span>
+            <div><h4>录音带里的第三个人</h4><span>悬疑 · 家庭记忆的另一种写法</span></div>
+          </li>
+          <li>
+            <span class="rank">05</span>
+            <div><h4>两个人的菜单</h4><span>情感 · 用食物丈量一段关系</span></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote-band" aria-label="短篇合集编辑手记摘录">
+    <div class="wrap">
+      <blockquote>“短篇合集的难处不在于把好故事放在一起，而在于让它们彼此照亮。读完之后，你记住的可能不是情节，而是几个下午的光。”<cite>—— 短篇合集编辑手记 · 第三十六辑</cite></blockquote>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Collection Journal</span>
+        <h2 id="journalTitle">合集日志与短篇资讯</h2>
+        <p>记录每一辑短篇合集的编辑过程、作者访谈与读者反馈，也聊一些关于短篇写作的具体问题。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>《冬夜短篇合集》正式上线</h3>
+          <p>本辑以“冬天的声音”为主题，收录十二篇短篇小说，线上版同步开放，纸质版首批附作者手写摘句卡。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>作者对谈：短篇的结尾为什么常常是安静的</h3>
+          <p>三位常驻作者聊了聊短篇故事结尾的处理方式，讨论集中在“不解释”的尺度与读者信任的问题。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-05">2026 年 11 月 5 日</time>
+          <h3>读者共读：三百人同读一篇短篇</h3>
+          <p>本月共读选择了《搬家日的雨》，读者在留言区分享自己最后一次搬家的细节，编辑将其中十七条整理进下一辑手记。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-22">2026 年 10 月 22 日</time>
+          <h3>短篇投稿通道持续开放</h3>
+          <p>短篇合集长期征集 3000 至 10000 字的原创短篇小说，题材不限，优先考虑完成度高、有独特叙述视角的作品。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="margin-inline:auto;text-align:center">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faqTitle">关于短篇合集的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短篇合集多久更新一次？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>短篇合集每月上线一辑，每辑收录十二篇短篇小说，分四周更新完毕。专辑上线当周会先放出三篇试读，之后每周补入三篇，最后一篇与编辑手记同时发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向短篇合集投稿？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>投稿需为原创且未在其他平台完整发表过的短篇小说，字数在 3000 至 10000 字之间。请在稿件开头附上作者署名、联系方式与一句故事简介。初审周期为三周，通过后会收到编辑的具体修改意见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线上阅读需要付费吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>短篇合集的线上试读部分永久免费，完整专辑与往辑存档对注册读者开放。纸质合集单独发售，购买纸书的读者可凭书内码解锁对应线上专辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以转载合集里的短篇小说吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>短篇合集内所有作品的著作权归作者所有。非商业转载请注明出处与作者，商业用途请联系编辑取得授权。我们鼓励读者分享，但反对未署名的整篇搬运。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与每月共读？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每月初短篇合集会在合集日志中公布当月共读篇目，读者在对应短篇页面下方留言即可参与。共读持续三周，编辑会挑选部分留言整理成共读纪要，附在下一辑短篇合集的编辑手记中。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h4>短篇合集</h4>
+        <p>一个以主题编辑为核心的短篇小说阅读品牌，一月一辑，收录中文短篇故事与作者手记，让短篇成为可以被期待的日常。</p>
+        <p><a href="#top">返回顶部 ↑</a></p>
+      </div>
+      <div>
+        <h4>阅读</h4>
+        <ul>
+          <li><a href="#works">短篇精选</a></li>
+          <li><a href="#picks">编辑推荐</a></li>
+          <li><a href="#works">冬夜短篇合集</a></li>
+          <li><a href="#journal">往辑存档</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#journal">短篇投稿</a></li>
+          <li><a href="#faq">共读问答</a></li>
+          <li><a href="#journal">作者对谈</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>编辑邮箱：editor@duanpianjihe.example</li>
+          <li>投稿邮箱：story@duanpianjihe.example</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 短篇合集 · 保留所有权利</span>
+      <span>短篇小说 · 短篇故事 · 在线阅读</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"短篇合集",
+  "url":"https://www.duanpianjihe.example/",
+  "description":"短篇合集是专注中文短篇小说与故事精选的阅读品牌，按月推出主题短篇合集，收录都市、情感、悬疑与治愈故事。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.duanpianjihe.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"短篇合集",
+    "description":"以主题编辑为核心的短篇小说阅读品牌，一月一辑。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* active nav on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 140;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* share / copy link */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给同读的人');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('storySearch');
+  var searchClear = document.getElementById('searchClear');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all' || cat === activeCat);
+      var matchQ = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var ok = matchCat && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyHint.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeCat = chip.getAttribute('data-cat');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+      showToast('已筛选：' + (activeCat === 'all' ? '全部短篇' : activeCat));
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchClear.addEventListener('click', function(){
+    searchInput.value = '';
+    activeCat = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-cat') === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* like toggle */
+  document.querySelectorAll('.card .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent = base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        span.textContent = base + 1;
+        showToast('已收藏这一篇短篇');
+      }
+    });
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(panel){
+        if(expanded){ panel.classList.remove('open'); panel.style.maxHeight = '0px'; }
+        else { panel.classList.add('open'); panel.style.maxHeight = panel.scrollHeight + 'px'; }
+      }
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
